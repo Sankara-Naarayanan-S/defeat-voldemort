@@ -83,7 +83,7 @@ app.post('/gaunt-shack/marvolo/ring', (req, res) => {
 });
 
 // ===================================
-// HORCRUX 3: Slytherin's Locket (Real one - Forest of Dean)
+// HORCRUX 3: Slytherin's Locket
 // ===================================
 app.post('/forest-of-dean/locket', (req, res) => {
   // Check if previous horcrux destroyed (Ring)
@@ -392,12 +392,8 @@ app.use('*', (req, res) => {
 const PORT = 3000;
 app.listen(PORT, () => {
   console.log('⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡');
-  console.log('    CTF CHALLENGE');
+  console.log('CTF CHALLENGE');
   console.log('⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡');
   console.log('📍 Server: http://localhost:3000');
-  console.log('📡 All responses: JSON only');
-  console.log('🔒 HTML pages: NONE');
-  console.log('📚 Knowledge required: Harry Potter canon');
-  console.log('⚔️  Find all 7 horcruxes to win');
-  console.log('⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡');
+
 });
